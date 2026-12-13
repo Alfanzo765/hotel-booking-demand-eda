@@ -3,6 +3,7 @@
 Proyek analisis data *end-to-end* untuk studi kasus **"From Data to Insight: Exploratory Data Analysis for Decision Making"** menggunakan kerangka kerja **CRISP-DM**. Proyek ini mencakup landasan teori, *data wrangling* (*gathering*, *assessing*, *cleaning*), *Exploratory Data Analysis* (EDA), visualisasi eksplanatori, pemodelan **Machine Learning** pra-kedatangan (bebas *data leakage*) untuk memperkuat insight, serta **dashboard interaktif Streamlit**.
 
 - **Penyusun:** Alfanzo Galih Arbi Permadi
+- **Google Colab (Live):** [ML_Alfanzo Galih Arbi Permadi.ipynb](https://colab.research.google.com/drive/1BsakQD0WR2QbHlc6QAxmCl6BXBQCnJKb)
 - **Notebook Utama:** [`ML_Alfanzo Galih Arbi Permadi.ipynb`](./ML_Alfanzo%20Galih%20Arbi%20Permadi.ipynb) (tersedia juga salinan [`notebook.ipynb`](./notebook.ipynb))
 - **Dashboard Interaktif:** [`dashboard.py`](./dashboard.py)
 
@@ -45,8 +46,8 @@ Pastikan Python 3.9+ telah terpasang, lalu jalankan perintah berikut di terminal
 
 ```bash
 # 1. Clone repositori
-git clone <URL_REPOSITORY_GITHUB>
-cd <NAMA_FOLDER_REPO>
+git clone https://github.com/Alfanzo765/hotel-booking-demand-eda.git
+cd hotel-booking-demand-eda
 
 # 2. (Opsional) Buat dan aktifkan virtual environment
 python -m venv .venv
