@@ -5,8 +5,9 @@ Proyek analisis data *end-to-end* untuk studi kasus **"From Data to Insight: Exp
 - **Penyusun:** Alfanzo Galih Arbi Permadi
 - **Live Streamlit Dashboard:** [hotel-booking-demand-eda-alfanzo.streamlit.app](https://hotel-booking-demand-eda-alfanzo.streamlit.app)
 - **Google Colab (Live):** [ML_Alfanzo Galih Arbi Permadi.ipynb](https://colab.research.google.com/drive/1BsakQD0WR2QbHlc6QAxmCl6BXBQCnJKb)
-- **Notebook Utama:** [`ML_Alfanzo Galih Arbi Permadi.ipynb`](./ML_Alfanzo%20Galih%20Arbi%20Permadi.ipynb) (tersedia juga salinan [`notebook.ipynb`](./notebook.ipynb))
+- **Notebook Utama:** [`ML_Alfanzo Galih Arbi Permadi.ipynb`](./ML_Alfanzo%20Galih%20Arbi%20Permadi.ipynb)
 - **Dashboard Interaktif:** [`dashboard.py`](./dashboard.py)
+- **Laporan PDF:** [`ML_Alfanzo Galih Arbi Permadi.pdf`](./ML_Alfanzo%20Galih%20Arbi%20Permadi.pdf)
 
 ---
 
@@ -25,10 +26,10 @@ Proyek analisis data *end-to-end* untuk studi kasus **"From Data to Insight: Exp
 ```text
 .
 ├── ML_Alfanzo Galih Arbi Permadi.ipynb   # Notebook analisis lengkap (Colab-ready)
-├── notebook.ipynb                        # Salinan notebook sesuai nama template
 ├── dashboard.py                          # Aplikasi dashboard interaktif Streamlit
 ├── requirements.txt                      # Daftar seluruh library Python
 ├── README.md                             # Dokumentasi proyek
+├── ML_Alfanzo Galih Arbi Permadi.pdf     # Laporan analisis
 └── outputs/
     └── figures/                          # Visualisasi hasil analisis & screenshot dashboard
 ```
@@ -39,7 +40,7 @@ Proyek analisis data *end-to-end* untuk studi kasus **"From Data to Insight: Exp
 
 ### 1. Menjalankan Notebook di Google Colab (Direkomendasikan)
 1. Buka [Google Colab](https://colab.research.google.com/).
-2. Pilih **File → Upload notebook**, lalu unggah file `ML_Alfanzo Galih Arbi Permadi.ipynb` (atau `notebook.ipynb`).
+2. Pilih **File → Upload notebook**, lalu unggah file `ML_Alfanzo Galih Arbi Permadi.ipynb`.
 3. Klik **Runtime → Run all** (`Ctrl + F9`). Dataset akan diunduh otomatis (melalui KaggleHub / mirror publik) tanpa memerlukan konfigurasi manual.
 
 ### 2. Menjalankan Notebook & Dashboard di Local Environment
